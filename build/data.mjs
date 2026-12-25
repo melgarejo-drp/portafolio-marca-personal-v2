@@ -202,6 +202,34 @@ export const PROJECTS = [
     kpis: [['Prenominado', 'Smartfilms 2026'], ['Gala', 'De premiación']],
     media: [{ drive: '1lbuggX8FyYBGBHdWY_yc0bbcXQQ4XmJs', title: 'Roque' }]
   },
+  // Borradores pendientes de material (video, portada, año y textos). Quitar `draft` para publicar
+  // y moverlos a su lugar cronológico.
+  {
+    slug: 'munequita', title: 'Muñequita', short: 'Muñequita',
+    year: null, format: 'Cortometraje · Proyecto 48', role: '',
+    tags: ['cortos'], tone: 'ink', media: [], draft: true
+  },
+  {
+    slug: 'estrellas-y-cigarras', title: 'Estrellas y Cigarras',
+    year: null, format: 'Largometraje', role: 'VFX',
+    tags: [], tone: 'ink', media: [], draft: true
+  },
+  {
+    slug: 'rastrojo', title: 'Rastrojo',
+    year: null, format: 'Cortometraje', role: 'Montaje y color',
+    tags: ['cortos', 'color'], tone: 'ink', media: [], draft: true
+  },
+  {
+    slug: 'emi-365', title: 'emi 365 — Manifiesto con IA', short: 'emi 365',
+    year: null, format: 'Manifiesto con IA', role: '', client: 'Emi Falck',
+    reto: 'Acompañar el cambio de posicionamiento de Emi Falck.',
+    tags: ['ia'], tone: 'accent', media: [], draft: true
+  },
+  {
+    slug: 'ucm-uruguay', title: 'UCM — Workflow de fotografía con IA', short: 'UCM Uruguay',
+    year: null, format: 'Workflow de fotografía con IA', role: 'Producción del workflow', client: 'UCM · Uruguay',
+    tags: ['ia'], tone: 'sand', media: [], draft: true
+  },
   {
     // Pendiente: no hay material de Humind en el repo de Lemon Drop.
     // Completar portada, textos y piezas, y quitar `draft` para publicarlo.
@@ -365,6 +393,8 @@ export const COLLECTIONS = [
       ]
     }
   },
+  // Pendiente: fotos en img/colecciones/kinder/ y relato (story). Sin fotos no aparece en el sitio.
+  { slug: 'kinder', title: 'Kinder', subtitle: 'Fotografía para un cortometraje' },
   {
     // Recopilatorio de diseño gráfico: galería simple (sin `story`), en orden de fecha.
     slug: 'flyers-la-base', title: 'Flyers de La Base', subtitle: 'Diseño gráfico impulsado con IA', kind: 'Diseño gráfico', unit: 'piezas',

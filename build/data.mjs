@@ -92,7 +92,7 @@ export const PROJECTS = [
     media: [{ yt: 'yoOdx2D37ps', title: 'Dopamine — Jara' }]
   },
   {
-    slug: 'un-perdon-no-es-suficiente', title: 'Un perdón no es suficiente',
+    slug: 'un-perdon-no-es-suficiente', studio: 'Independiente', title: 'Un perdón no es suficiente',
     year: 2024, format: 'Cortometraje', role: 'Director de posproducción, DP y colorista',
     tags: ['cortos', 'color'], cover: '/img/perdon.webp',
     media: [{ drive: '1KuXJic0fXOw-w7AeqzAI1v2P5Khz6jxk', title: 'Un perdón no es suficiente' }]
@@ -169,7 +169,7 @@ export const PROJECTS = [
     ]
   },
   {
-    slug: 'kling-3', studio: 'Lemon Drop', title: 'Kling 3.0',
+    slug: 'kling-3', studio: 'Independiente', title: 'Kling 3.0',
     year: 2026, format: 'Video generativo con IA', role: '', client: 'Kling',
     tags: ['ia'], cover: '/img/kling-3.webp',
     reto: '¿Cómo lanzar el modelo de video más potente y mostrar su poder?',
@@ -177,7 +177,7 @@ export const PROJECTS = [
     media: [{ video: '/media/kling-3.mp4', poster: '/img/kling-3.webp', title: 'Kling 3.0' }]
   },
   {
-    slug: 'hedra', studio: 'Lemon Drop', title: 'Hedra',
+    slug: 'hedra', studio: 'Independiente', title: 'Hedra',
     year: 2026, format: 'Video generativo con IA', role: '', client: 'Hedra',
     tags: ['ia'], cover: '/img/hedra.webp',
     reto: 'Hacer destacar a la marca en un mercado tan competitivo como las plataformas de IA.',

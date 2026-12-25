@@ -357,7 +357,7 @@ export const COLLECTIONS = [
     // Disposiciones: duo, duo-r, trio, mosaic (3 o 4 fotos), wide (a sangre). TEXTOS: BORRADOR para corregir.
     story: {
       // [etiqueta, texto, enlace opcional]
-      meta: [['Chef', 'Felipe Hincapié · @chef_felipeh', 'https://www.instagram.com/chef_felipeh/'], ['Lugar', 'Beluga · @belugarest.hifi', 'https://www.instagram.com/belugarest.hifi/'], ['Grupo', 'Grupo Altas Vistas · @grupoaltasvistas', 'https://www.instagram.com/grupoaltasvistas/'], ['Ocasión', 'Experiencia privada · libro *Al fuego*'], ['Rol', 'Fotografía'], ['Año', '2026']],
+      meta: [['Chef', 'Felipe Hincapié · @chef_felipeh', 'https://www.instagram.com/chef_felipeh/'], ['Lugar', 'Beluga · @belugarest.hifi', 'https://www.instagram.com/belugarest.hifi/'], ['Grupo', 'Grupo Altas Vistas · @grupoaltasvistas', 'https://www.instagram.com/grupoaltasvistas/'], ['Ocasión', 'Experiencia privada · libro *Al fuego*'], ['Estudio', 'Lemon Drop'], ['Rol', 'Fotografía'], ['Año', '2026']],
       intro: 'Una noche, una cocina abierta y un libro que todavía olía a tinta. Felipe Hincapié convirtió Beluga, del Grupo Altas Vistas, en el escenario de una experiencia privada: un menú que recorría las páginas de *Al fuego*, servido a pocos metros de donde se cocinaba. Mi trabajo era estar ahí sin estorbar, y lograr que las fotos se sintieran como la noche y no como un catálogo.',
       chapters: [
         {
@@ -398,7 +398,7 @@ export const COLLECTIONS = [
   {
     slug: 'el-castillo', title: 'El Castillo', subtitle: 'Pole dance en un antiguo prostíbulo del barrio Santa Fe',
     story: {
-      meta: [['Lugar', 'El Castillo · barrio Santa Fe, Bogotá'], ['Disciplina', 'Pole dance'], ['Rol', 'Fotografía'], ['Año', '2023']],
+      meta: [['Lugar', 'El Castillo · barrio Santa Fe, Bogotá'], ['Disciplina', 'Pole dance'], ['Producción', 'Independiente'], ['Rol', 'Fotografía'], ['Año', '2023']],
       intro: 'En el barrio Santa Fe, en el centro de Bogotá, hay una casa que durante años fue un prostíbulo. Hoy se llama El Castillo y es otra cosa: un lugar donde comunidades LGBTIQ+ llegan a crear, entrenar y expresarse. Entré a fotografiar una de esas formas de expresión, el *pole dance*, y lo que pasa cuando un cuerpo vuelve a ocupar, en sus propios términos, un espacio que antes lo vendía.',
       chapters: [
         {
@@ -422,7 +422,7 @@ export const COLLECTIONS = [
   {
     slug: 'el-olimpo', title: 'El Olimpo', subtitle: 'El taller de Cindy, «la madre», en el barrio Santa Fe',
     story: {
-      meta: [['Taller', 'El Olimpo · barrio Santa Fe, Bogotá'], ['Diseñadora', 'Cindy, «la madre»'], ['Oficio', 'Diseño de modas y costura'], ['Rol', 'Fotografía'], ['Año', '2023']],
+      meta: [['Taller', 'El Olimpo · barrio Santa Fe, Bogotá'], ['Diseñadora', 'Cindy, «la madre»'], ['Oficio', 'Diseño de modas y costura'], ['Producción', 'Independiente'], ['Rol', 'Fotografía'], ['Año', '2023']],
       intro: 'A Cindy le dicen «la madre». Es una mujer trans, diseñadora de modas, que vive en el barrio Santa Fe, en Bogotá, y se ganó el apodo por acoger a muchas personas que no tenían dónde estar. *El Olimpo* es su proyecto artístico: un taller donde la costura es oficio, refugio y escenario. Esta serie retrata a Cindy en su taller y, sobre todo, lo que allí se construye: el lugar, las herramientas y las piezas.',
       chapters: [
         {
@@ -446,7 +446,7 @@ export const COLLECTIONS = [
   {
     slug: 'la-base-fraternidad', title: 'La Base Fraternidad', subtitle: 'La fiesta universitaria del centro de Bogotá',
     story: {
-      meta: [['Lugar', 'La Base Fraternidad · centro de Bogotá'], ['Escena', 'Fiesta universitaria'], ['Rol', 'Fotografía'], ['Año', '2024']],
+      meta: [['Lugar', 'La Base Fraternidad · centro de Bogotá'], ['Escena', 'Fiesta universitaria'], ['Producción', 'Independiente'], ['Rol', 'Fotografía'], ['Año', '2024']],
       intro: 'En el centro de Bogotá hay una casa dispuesta como discoteca. Se llama La Base Fraternidad y se llena de universitarios. Esta serie es sobre lo que pasa cuando una casa se vuelve pista: la fiesta, el calor, el baile.',
       chapters: [
         {

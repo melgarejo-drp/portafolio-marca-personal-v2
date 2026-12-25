@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync, rmSync
 import { join, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { SITE, TAGS, PROJECTS, FEATURED, SERVICES, COLLECTIONS, REELS } from './data.mjs';
+import { SITE, TAGS, PROJECTS, FEATURED, SERVICES, COLLECTIONS, REELS, AI_CASE } from './data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const YEAR = 2026;
@@ -90,6 +90,7 @@ function artistLoop(cls = '') {
 
 const NAV = [
   ['trabajos', '/trabajos', 'Trabajos'],
+  ['ia', '/ia-aplicada', 'IA aplicada'],
   ['redes', '/redes', 'Edición para redes'],
   ['marca', '/marca-personal', 'Marca personal'],
   ['fotografia', '/#fotografia', 'Fotografía']
@@ -652,6 +653,7 @@ function projectPage(p, i) {
     <dl class="p-meta">${meta.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
   </div>
   <div class="wrap">
+    ${p.caseUrl ? `<div class="p-actions"><a class="pill pill-dark" href="${esc(p.caseUrl)}">Ver el caso completo ${ICON.arrow}</a></div>` : ''}
     ${p.link ? `<div class="p-actions"><a class="pill pill-dark" href="${esc(p.link)}" target="_blank" rel="noreferrer noopener">Ver la pieza completa ${ICON.arrow}</a></div>` : ''}
   </div>
   ${p.reto || p.respuesta ? `<div class="wrap p-text">
@@ -819,6 +821,119 @@ ${lightbox()}`;
   return page({ title: `${c.title} — ${c.subtitle}`, path: `/coleccion/${c.slug}`, body, og: c.cover || '/img/og.jpg', current: 'fotografia' });
 }
 
+/* ---------------------------------------------------------------- IA aplicada */
+
+// Texto con *cursiva gris* para titulares del caso.
+const em = (t) => esc(t).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const aiHead = (n, label, title) => `
+      <p class="eyebrow ai-eyebrow"><b>${n}</b> · ${esc(label)}</p>
+      <h2 class="ai-title">${em(title)}</h2>`;
+
+function iaPage() {
+  const c = AI_CASE;
+  const flow = (steps, cls = '') => `<ol class="ai-flow ${cls}">${steps.map(([k, t, d], i) => `<li class="${i === steps.length - 1 ? 'is-out' : ''}"><span class="eyebrow">${esc(k)}</span><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join('')}</ol>`;
+  const node = ([k, t, d], dark = false) => `<div class="ai-node${dark ? ' is-center' : ''}"><span class="eyebrow">${esc(k)}</span><b>${esc(t)}</b><span>${esc(d)}</span></div>`;
+  const body = `
+<section class="page-hero ai-hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="ai-dot" aria-hidden="true"></span>${esc(c.eyebrow)}</p>
+    <h1 class="page-title">${em(c.title)}</h1>
+    <div class="ai-intro">
+      <p class="p-lead">${esc(c.lede)}</p>
+      <dl class="p-meta ai-meta">${c.meta.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+    </div>
+    <p class="ai-summary">${esc(c.summary)}</p>
+  </div>
+</section>
+
+<section class="section ai-sec">
+  <div class="wrap">
+    ${aiHead('01', 'El problema', c.problem.title)}
+    <p class="ai-text">${esc(c.problem.text)}</p>
+    <div class="ai-cards">${c.problem.cards.map(([k, v, d], i) => `
+      <article class="ai-card reveal" style="--d:${i * 80}ms"><span class="eyebrow">${esc(k)}</span><b class="ai-big">${esc(v)}</b><p>${esc(d)}</p></article>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="section ai-sec">
+  <div class="wrap">
+    ${aiHead('02', 'Mi proceso', c.process.title)}
+    <div class="ai-table-wrap"><table class="ai-table">
+      <thead><tr><th>Frente</th><th>Lo que probé</th><th>Lo que elegí</th><th>Por qué</th></tr></thead>
+      <tbody>${c.process.rows.map((r) => `<tr>${r.map((x, i) => `<td${i === 0 ? ' class="ai-front"' : ''}>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody>
+    </table></div>
+    <h3 class="ai-sub">${em(c.process.lanesTitle)}</h3>
+    <div class="ai-lanes" role="img" aria-label="Así se mueve un brief: el ejecutivo lo recibe, el copywriter escribe, gráficos y edición diseñan, y el ejecutivo revisa y aprueba.">
+      <span class="ai-review" aria-hidden="true"><i>Revisión</i></span>
+      ${c.process.lanes.map(([id, name, clips]) => `
+      <div class="ai-lane"><span class="ai-lane-label"><b>${esc(id)}</b> ${esc(name)}</span>
+        <div class="ai-lane-track">${clips.map(([x, w, t, d]) => `<span class="ai-clip" style="--x:${x}%;--w:${w}%"><b>${esc(t)}</b><span class="eyebrow">${esc(d)}</span></span>`).join('')}</div>
+      </div>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="section ai-sec">
+  <div class="wrap">
+    ${aiHead('03', 'Qué construí', 'Una herramienta por rol. *Una sola marca.*')}
+    <div class="ai-cards">${c.roles.map(([t, items], i) => `
+      <article class="ai-card reveal" style="--d:${i * 80}ms"><h3>${esc(t)}</h3><ul>${items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></article>`).join('')}
+    </div>
+    <p class="eyebrow ai-base">Base común: la información y el sistema de diseño de cada marca (EMI, Humind)</p>
+    <h3 class="ai-sub">Todo pasa por <em>Claude.</em></h3>
+    <div class="ai-hub">
+      <div class="ai-hub-col">${c.hub.left.map((n) => node(n)).join('')}</div>
+      <div class="ai-hub-mid">${node(c.hub.center, true)}</div>
+      <div class="ai-hub-col">${c.hub.right.map((n) => node(n)).join('')}</div>
+    </div>
+    <div class="ai-builds">${c.builds.map((b) => `
+      <article class="ai-build reveal">
+        <span class="ai-build-n">${esc(b.n)}</span>
+        <div class="ai-build-copy">
+          <h3 class="ai-build-title">${em(b.title)}</h3>
+          <p>${esc(b.text)}</p>
+          <p class="eyebrow">${esc(b.tools)}</p>
+        </div>
+        ${b.kpi ? `<div class="ai-kpi"><span class="eyebrow">${esc(b.kpiLabel)}</span><b>${esc(b.kpi)}</b></div>` : '<div></div>'}
+        ${b.pipeline ? `<div class="ai-pipe"><h4 class="ai-pipe-title">De un Excel a <em>30 historias.</em></h4>${flow(c.pipeline)}
+          <ul class="ai-out">${c.pipelineOut.map(([t, d]) => `<li><b>${esc(t)}</b><span>${esc(d)}</span></li>`).join('')}</ul></div>` : ''}
+      </article>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="section ai-sec">
+  <div class="wrap">
+    ${aiHead('04', 'El resultado', 'Lo que *cambió.*')}
+    <ul class="ai-bars">${c.results.map(([t, who, v, w]) => `
+      <li><div class="ai-bar-head"><span>${esc(t)} <i class="eyebrow">${esc(who)}</i></span><b>${esc(v)}</b></div>
+        <span class="ai-bar" aria-hidden="true"><i style="--w:${w}%"></i></span></li>`).join('')}
+    </ul>
+    <p class="eyebrow ai-legend"><span class="ai-sw is-before"></span>Antes <span class="ai-sw is-now"></span>Ahora · ${esc(c.note)}</p>
+  </div>
+</section>
+
+<section class="section ai-dark">
+  <div class="wrap">
+    ${aiHead('05', 'Lo que sigue', c.next.title)}
+    <p class="ai-text">${esc(c.next.text)}</p>
+    <ol class="ai-steps">${c.next.steps.map(([t, d], i) => `<li class="reveal" style="--d:${i * 80}ms"><span class="eyebrow">${pad(i + 1)}</span><b>${esc(t)}</b><p>${esc(d)}</p></li>`).join('')}</ol>
+  </div>
+</section>
+
+<section class="section ai-close">
+  <div class="wrap">
+    <p class="eyebrow">Lo que aprendí</p>
+    <p class="ai-learned">${esc(c.learned)}</p>
+    <p class="ai-quote">${em(c.close)}</p>
+    <div class="ai-cta"><a class="pill pill-dark" href="/contacto">Llevemos la IA a tu equipo ${ICON.arrow}</a><a class="pill" href="/proyecto/monica-gomez-jaramillo">Otro caso: 12 reels en 40 minutos ${ICON.arrow}</a></div>
+  </div>
+</section>`;
+  return page({ title: 'IA aplicada · Humind AI-First', path: '/ia-aplicada', body, current: 'ia', bodyClass: 'is-ia',
+    desc: 'Caso Humind AI-First: cómo Simón Melgarejo llevó la IA a todo el equipo de una agencia creativa con agentes, sistemas de diseño, plugins y MCP. Informes de 3 días a 2 horas.' });
+}
+
 /* ---------------------------------------------------------------- 404 */
 
 function notFound() {
@@ -847,6 +962,7 @@ out('trabajos.html', trabajosPage());
 out('redes.html', redesPage());
 out('marca-personal.html', marcaPage());
 out('contacto.html', contactPage());
+out('ia-aplicada.html', iaPage());
 ordered.forEach((p, i) => out(`proyecto/${p.slug}.html`, projectPage(p, i)));
 collections.filter((c) => c.photos.length).forEach((c) => out(`coleccion/${c.slug}.html`, collectionPage(c)));
 out('404.html', notFound());
@@ -857,6 +973,7 @@ out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>/redes</loc><priority>0.8</priority></url>
   <url><loc>/marca-personal</loc><priority>0.8</priority></url>
   <url><loc>/contacto</loc><priority>0.8</priority></url>
+  <url><loc>/ia-aplicada</loc><priority>0.9</priority></url>
 ${ordered.map((p) => `  <url><loc>/proyecto/${p.slug}</loc><priority>0.7</priority></url>`).join('\n')}
 ${collections.filter((c) => c.photos.length).map((c) => `  <url><loc>/coleccion/${c.slug}</loc><priority>0.6</priority></url>`).join('\n')}
 </urlset>

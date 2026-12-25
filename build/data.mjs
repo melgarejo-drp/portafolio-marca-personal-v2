@@ -231,12 +231,86 @@ export const PROJECTS = [
     tags: ['ia'], tone: 'sand', media: [], draft: true
   },
   {
-    // Pendiente: no hay material de Humind en el repo de Lemon Drop.
-    // Completar portada, textos y piezas, y quitar `draft` para publicarlo.
-    slug: 'humind', title: 'Humind', year: 2026, format: 'Por definir', role: '',
-    tags: ['ia'], tone: 'ink', reto: '', respuesta: '', media: [], draft: true
+    // El caso completo vive en /ia-aplicada (AI_CASE, abajo).
+    slug: 'humind', title: 'Humind AI-First', short: 'Humind AI-First',
+    year: 2026, format: 'Implementación de IA', role: 'AI Specialist', client: 'Humind',
+    tags: ['ia'], tone: 'ink', caseUrl: '/ia-aplicada',
+    reto: 'Buena parte del tiempo del equipo se iba en tareas mecánicas: informes, búsqueda de stock, adaptación de plantillas y presentaciones. Había que producir más rápido sin perder calidad ni reemplazar a nadie.',
+    respuesta: 'Un sistema de IA para toda la agencia: agentes, sistemas de diseño, plugins y conexiones por MCP que cubren desde el análisis de datos hasta la exportación de piezas.',
+    kpis: [['3 días → 2 h', 'Informe de métricas'], ['30 h → 2 h', 'Jornadas de salud al mes'], ['−70%', 'Tiempo de entrega']],
+    media: []
   }
 ];
+
+// Pestaña "IA aplicada" (/ia-aplicada): caso de estudio de Humind. Texto entre *asteriscos* = cursiva gris.
+// Las cifras son estimaciones basadas en la operación del equipo.
+export const AI_CASE = {
+  eyebrow: 'Caso de estudio · IA aplicada',
+  title: 'Humind, *AI-First.*',
+  lede: 'Cómo llevé la IA a todo el equipo de una agencia creativa, sin reemplazar a nadie.',
+  summary: 'En Humind implementé IA en el trabajo diario de ejecutivos, copywriters, diseñadores y editores. No fue una sola herramienta, sino un conjunto de agentes, sistemas de diseño, plugins y conexiones que cubre desde el análisis de datos hasta la exportación de piezas. La IA asume lo repetitivo; el criterio creativo sigue en las personas.',
+  meta: [['Cliente', 'Humind, agencia creativa y productora · Bogotá'], ['Rol', 'AI Specialist: diseño de flujos, desarrollo de herramientas y automatización'], ['Herramientas', 'Claude, Claude Code, Antigravity, MCP, After Effects, Premiere Pro, Higgsfield, ElevenLabs']],
+  problem: {
+    title: 'Una agencia creativa pierde horas en *lo que no es creativo.*',
+    text: 'Buena parte del tiempo del equipo se iba en tareas mecánicas: armar informes, buscar material de stock, adaptar plantillas y preparar presentaciones. Necesitábamos producir más rápido sin perder calidad ni reemplazar a nadie.',
+    cards: [
+      ['Ejecutivos y copys', '3 días', 'Por cada informe de métricas, armado a mano desde varias fuentes.'],
+      ['Gráficos y editores', '30 jornadas', 'De salud al mes para EMI, en videos por fecha y por ciudad, para salir el mismo día.'],
+      ['Todo el equipo', 'Pasos manuales', 'Buscar, descargar y ordenar material, voces y referencias saltando entre páginas.']
+    ]
+  },
+  process: {
+    title: 'Primero el problema de cada rol. *Después la herramienta.*',
+    rows: [
+      ['Métricas', 'Conectar Metricool', 'Informes directos de Meta más el contexto del negocio', 'Los datos de Metricool no eran exactos'],
+      ['Marca', 'Claude Design separado de los proyectos de marca', 'Negocio y diseño en un mismo proyecto de Claude', 'Así la información se puede encadenar'],
+      ['Jornadas', 'Esperar herramientas oficiales', 'Un MCP propio que conecta Antigravity con After Effects', 'Aún no existían los MCP de Claude ni de Higgsfield']
+    ],
+    lanesTitle: 'Cada rol en su pista. *La IA en cada una.*',
+    lanes: [
+      ['V1', 'Ejecutivo', [[0, 26, 'Recibe el brief', 'Métricas · Marca'], [83, 17, 'Revisa', 'Aprueba']]],
+      ['V2', 'Copywriter', [[26, 26, 'Escribe el texto', 'Skills de texto']]],
+      ['V3', 'Gráficos y edición', [[52, 30, 'Diseña y edita', 'Stock Search · MCP']]]
+    ]
+  },
+  roles: [
+    ['Ejecutivos de cuentas', ['Agente de métricas', 'Sistemas de diseño de marca', 'Primer borrador de presentaciones']],
+    ['Copywriters', ['Informes de métricas', 'Transcripción de videos', 'Podcast completo a piezas para redes']],
+    ['Gráficos y editores', ['Pipeline de jornadas de salud', 'Stock Search para After Effects', 'Scripts y extensión de video', 'MCP de Higgsfield y ElevenLabs']]
+  ],
+  hub: {
+    left: [['Datos', 'Informes de Meta', 'Pauta y orgánico de EMI'], ['Ideas', 'Notion', 'Base de ideas y guiones'], ['Voz', 'ElevenLabs', 'Voz de cada marca por MCP']],
+    center: ['Centro', 'Claude', 'Proyectos, skills y marcas'],
+    right: [['Edición', 'After Effects', 'Bridge MCP y Stock Search'], ['Edición', 'Premiere', 'Control por MCP de Higgsfield'], ['Imagen y video', 'Higgsfield', 'Generación por MCP']]
+  },
+  builds: [
+    { n: '01', title: 'Agente de *métricas.*', text: 'Analiza pauta y contenido orgánico, y entrega un informe HTML adaptado a cada cliente. Primero lo probamos con Metricool, pero los datos no eran exactos. Lo rediseñé para trabajar con informes descargados directamente de Meta, sumados al contexto del negocio (misión, visión e informes anteriores). No es automático: el copy revisa y decide.', kpi: '3 días → 2 h', kpiLabel: 'Tiempo por informe', tools: 'Claude · Informes de Meta · HTML' },
+    { n: '02', title: 'Sistemas de diseño *que la IA entiende.*', text: 'Convertí las marcas de EMI y Humind en sistemas que la IA puede aplicar en web, redes y presentaciones. Negocio y diseño viven en el mismo proyecto de Claude. Un ejecutivo de cuentas puede preparar el primer borrador de una presentación sin depender de un copy.', kpi: '−70%', kpiLabel: 'Tiempo de entrega del ejecutivo', tools: 'Claude · Claude Design · EMI · Humind' },
+    { n: '03', title: 'Jornadas de salud: *30 historias al mes.*', text: 'Cada mes llegan entre 27 y 30 jornadas de salud de EMI que deben publicarse como historias de Instagram, el mismo día o el día anterior. Sobre plantillas de After Effects creadas por el equipo de diseño, con campos renombrados (ciudad, hora y lugar), desarrollamos un MCP propio que conecta After Effects con Antigravity. El sistema lee un Excel o una imagen con las fechas, y luego crea, exporta y clasifica las piezas por ciudad y fecha.', kpi: '30 h → 2 h', kpiLabel: 'Horas al mes · una jornada suelta: 15 min', tools: 'Antigravity · Bridge MCP · After Effects · Skill', pipeline: true },
+    { n: '04', title: 'Stock Search: el banco de material, *dentro de After Effects.*', text: 'Plugin de After Effects que desarrollé con Claude Code. Busca fotos y videos en Pexels, Pixabay y Unsplash, en español o inglés y por tamaño, los importa a una carpeta del proyecto y reemplaza material sin reajustar escalas.', kpi: '−30%', kpiLabel: 'Tiempo de edición', tools: 'Claude Code · APIs de Pexels, Pixabay y Unsplash' },
+    { n: '05', title: 'Pequeñas herramientas, *muchas horas.*', text: 'Scripts de After Effects para seleccionar varios elementos, crear subtítulos, copiar estilos y buscar fuentes. Skills que transcriben videos y convierten un episodio de podcast completo en piezas para redes. Una extensión de navegador que marca la entrada y la salida en cualquier video web y descarga solo ese fragmento como referencia.', tools: 'Claude · Claude Code · Skills · Extensión de navegador' },
+    { n: '06', title: 'Imagen, video y voz, *conectados por MCP.*', text: 'Conecté Higgsfield y ElevenLabs al flujo de producción mediante MCP. Higgsfield controla Premiere y After Effects y genera imágenes cuando hace falta; ElevenLabs usa la voz de cada marca para crear los audios. Todo entra al proyecto sin saltar entre páginas. Lo usamos en reels, piezas para Cine Colombia y materiales de EMI, que cuenta con su propia voz de marca.', kpi: '−10%', kpiLabel: 'Tiempo de edición, según la entrega', tools: 'MCP de Higgsfield · MCP de ElevenLabs · Claude' },
+    { n: '07', title: 'Del iPhone al guion, *sin abrir el computador.*', text: 'Un atajo de iPhone guarda cada idea en una base de Notion. Una rutina de Claude las procesa y las convierte en guiones listos para trabajar.', tools: 'Atajos de iPhone · Notion · Rutina de Claude' }
+  ],
+  pipeline: [['Entrada', 'Excel o imagen', 'Fechas, ciudades y lugares'], ['Skill', 'Antigravity', 'Entiende qué piezas crear'], ['Conexión', 'Bridge MCP', 'MCP propio hacia After Effects'], ['Plantillas', 'After Effects', 'Campos: ciudad, hora, lugar'], ['Salida', 'Render', 'Exporta y clasifica']],
+  pipelineOut: [['Un video por fecha', 'Agrupa las jornadas del mismo día'], ['Videos por ciudad', 'Una pieza individual por ciudad'], ['Carpetas ordenadas', 'Listas para publicar']],
+  // [qué, quién, cifra, ancho de "ahora" en % del antes]
+  results: [
+    ['Informe de métricas', 'Ejecutivos y copys', '3 días → 2 h', 8],
+    ['Tiempo de entrega', 'Ejecutivos de cuentas', '−70%', 30],
+    ['Jornadas de salud al mes', 'Editores', '30 h → 2 h', 7],
+    ['Edición con Stock Search', 'Gráficos y editores', '−30%', 70],
+    ['Edición con MCP', 'Gráficos y editores', '−10%', 90]
+  ],
+  next: {
+    title: 'Una agencia paralela: *un agente por persona.*',
+    text: 'La visión que propuse a Humind es que cada persona tenga un agente que la represente. El lunes a las 9 a. m., cada quien encuentra un brief mejor armado, el trabajo adelantado y el punto exacto desde donde retomarlo.',
+    steps: [['El brief llega al correo', 'El agente lo lee y lo asocia al proyecto correcto.'], ['Despliega las tareas', 'Separa lo que toca a cada rol y adelanta su parte.'], ['Un dashboard central', 'Varios agentes en un solo lugar, controlables en remoto.'], ['Lunes, 9 a. m.', 'Cada persona recibe en el teléfono lo que adelantó su agente y desde dónde retomar.']]
+  },
+  learned: 'Implementar IA en una agencia no consiste en sumar herramientas. Consiste en entender cómo trabaja cada rol, quitarle la carga mecánica y dejarle más tiempo para decidir.',
+  close: 'La IA hace el trabajo repetitivo. *El criterio sigue siendo del equipo.*',
+  note: 'Las cifras son estimaciones basadas en la operación del equipo.'
+};
 
 // Orden de "Trabajo seleccionado" en el inicio.
 export const FEATURED = ['el-invasor', 'roque', 'cine-colombia-emi-falck', 'la-vida-no-es-una'];

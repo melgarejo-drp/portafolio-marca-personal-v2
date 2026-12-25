@@ -16,7 +16,7 @@
 <script>if('scrollRestoration' in history)history.scrollRestoration='manual';try{if(sessionStorage.getItem('pt')){document.documentElement.className+=' pt-in';sessionStorage.removeItem('pt');}}catch(e){}</script>
 <style>html{background:#F2F1EE}html.pt-in{background:#D62F1F}html.pt-in::after{content:"";position:fixed;inset:0;z-index:1000;background:#D62F1F}@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation:none}</style>
 <link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=386d85b535">
+<link rel="stylesheet" href="/assets/site.css?v=b4c38753b3">
 </head>
 <body class="is-home">
 
@@ -25,6 +25,7 @@
   <a class="brand" href="/" aria-label="Simón Melgarejo — inicio">Simón Melgarejo</a>
   <nav class="nav-links" aria-label="Principal">
     <a href="/trabajos">Trabajos</a>
+    <a href="/ia-aplicada">IA aplicada</a>
     <a href="/redes">Edición para redes</a>
     <a href="/marca-personal">Marca personal</a>
     <a href="/#fotografia">Fotografía</a>
@@ -36,6 +37,7 @@
   <nav aria-label="Menú móvil">
     <a href="/">Inicio</a>
     <a href="/trabajos">Trabajos</a>
+    <a href="/ia-aplicada">IA aplicada</a>
     <a href="/redes">Edición para redes</a>
     <a href="/marca-personal">Marca personal</a>
     <a href="/#fotografia">Fotografía</a>
@@ -65,7 +67,7 @@
   <div class="wrap">
     
     <div class="sec-head">
-      <h2 class="sec-title">Línea de tiempo <sup data-count>(19)</sup></h2>
+      <h2 class="sec-title">Línea de tiempo <sup data-count>(20)</sup></h2>
       <p class="sec-note">2026 → 2022 · Arrastra, desliza o usa ← →</p>
     </div>
     <div class="filters" role="group" aria-label="Filtrar proyectos" data-filters>
@@ -75,8 +77,16 @@
   </div>
   <div class="tl">
     <div class="tl-track" data-track><span class="tl-year" data-sep="2026" aria-hidden="true"><b>2026</b></span>
+      <a class="clip" href="/proyecto/humind" data-year="2026" data-tags="ia">
+        <span class="clip-media"><span class="type-cover tone-ink " aria-hidden="true"><span class="tc-title">Humind AI-First</span><span class="tc-meta"><span>Implementación de IA</span><span></span></span></span><span class="clip-idx">01</span></span>
+        <span class="clip-body">
+          <span class="clip-title">Humind AI-First</span>
+          <span class="clip-role">AI Specialist</span>
+          <span class="clip-bar"><span>Implementación de IA</span><span>2026</span></span>
+        </span>
+      </a>
       <a class="clip" href="/proyecto/roque" data-year="2026" data-tags="direccion cortos color">
-        <span class="clip-media"><img class="" src="/img/roque.webp" alt="Roque — Cortometraje" loading="lazy" decoding="async"><span class="clip-idx">01</span></span>
+        <span class="clip-media"><img class="" src="/img/roque.webp" alt="Roque — Cortometraje" loading="lazy" decoding="async"><span class="clip-idx">02</span></span>
         <span class="clip-body">
           <span class="clip-title">Roque</span>
           <span class="clip-role">Dirección, edición y color</span>
@@ -84,7 +94,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/cine-colombia-emi-falck" data-year="2026" data-tags="ia direccion color">
-        <span class="clip-media"><img class="" src="/img/cine-colombia.webp" alt="Comercial Cine Colombia — Emi Falck — Comercial con IA" loading="lazy" decoding="async"><span class="clip-idx">02</span></span>
+        <span class="clip-media"><img class="" src="/img/cine-colombia.webp" alt="Comercial Cine Colombia — Emi Falck — Comercial con IA" loading="lazy" decoding="async"><span class="clip-idx">03</span></span>
         <span class="clip-body">
           <span class="clip-title">Cine Colombia × Emi Falck</span>
           <span class="clip-role">Cine Colombia · Emi Falck</span>
@@ -92,7 +102,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/hedra" data-year="2026" data-tags="ia">
-        <span class="clip-media"><img class="" src="/img/hedra.webp" alt="Hedra — Video generativo con IA" loading="lazy" decoding="async"><span class="clip-idx">03</span></span>
+        <span class="clip-media"><img class="" src="/img/hedra.webp" alt="Hedra — Video generativo con IA" loading="lazy" decoding="async"><span class="clip-idx">04</span></span>
         <span class="clip-body">
           <span class="clip-title">Hedra</span>
           <span class="clip-role">Hedra</span>
@@ -100,7 +110,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/kling-3" data-year="2026" data-tags="ia">
-        <span class="clip-media"><img class="" src="/img/kling-3.webp" alt="Kling 3.0 — Video generativo con IA" loading="lazy" decoding="async"><span class="clip-idx">04</span></span>
+        <span class="clip-media"><img class="" src="/img/kling-3.webp" alt="Kling 3.0 — Video generativo con IA" loading="lazy" decoding="async"><span class="clip-idx">05</span></span>
         <span class="clip-body">
           <span class="clip-title">Kling 3.0</span>
           <span class="clip-role">Kling</span>
@@ -108,7 +118,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/monica-gomez-jaramillo" data-year="2026" data-tags="edicion ia">
-        <span class="clip-media"><img class="" src="/img/monica-gomez.webp" alt="Mónica Gómez Jaramillo — marca personal y edición automatizada — Edición automatizada con IA" loading="lazy" decoding="async"><span class="clip-idx">05</span></span>
+        <span class="clip-media"><img class="" src="/img/monica-gomez.webp" alt="Mónica Gómez Jaramillo — marca personal y edición automatizada — Edición automatizada con IA" loading="lazy" decoding="async"><span class="clip-idx">06</span></span>
         <span class="clip-body">
           <span class="clip-title">Mónica Gómez Jaramillo</span>
           <span class="clip-role">Edición de video y automatización</span>
@@ -116,7 +126,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/podcast-familia-y-empresas" data-year="2026" data-tags="edicion">
-        <span class="clip-media"><img class="fit-contain" src="/img/familia-y-empresas.webp" alt="Podcast Familia y Empresas — Contenidos sobre podcast" loading="lazy" decoding="async"><span class="clip-idx">06</span></span>
+        <span class="clip-media"><img class="fit-contain" src="/img/familia-y-empresas.webp" alt="Podcast Familia y Empresas — Contenidos sobre podcast" loading="lazy" decoding="async"><span class="clip-idx">07</span></span>
         <span class="clip-body">
           <span class="clip-title">Podcast Familia y Empresas</span>
           <span class="clip-role">Edición de video</span>
@@ -124,7 +134,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/sin-prisa-y-sin-pausa" data-year="2026" data-tags="edicion">
-        <span class="clip-media"><span class="type-cover tone-sand " aria-hidden="true"><span class="tc-title">Sin prisa y sin pausa</span><span class="tc-meta"><span>Promocionales para serie</span><span>Instagram ↗</span></span></span><span class="clip-idx">07</span></span>
+        <span class="clip-media"><span class="type-cover tone-sand " aria-hidden="true"><span class="tc-title">Sin prisa y sin pausa</span><span class="tc-meta"><span>Promocionales para serie</span><span>Instagram ↗</span></span></span><span class="clip-idx">08</span></span>
         <span class="clip-body">
           <span class="clip-title">Sin prisa y sin pausa</span>
           <span class="clip-role">Edición de video</span>
@@ -132,7 +142,7 @@
         </span>
       </a><span class="tl-year" data-sep="2025" aria-hidden="true"><b>2025</b></span>
       <a class="clip" href="/proyecto/se-lo-digo-en-concreto" data-year="2025" data-tags="edicion">
-        <span class="clip-media"><span class="type-cover tone-accent " aria-hidden="true"><span class="tc-title">Se lo digo en concreto</span><span class="tc-meta"><span>Serie vertical de opinión</span><span>Instagram ↗</span></span></span><span class="clip-idx">08</span></span>
+        <span class="clip-media"><span class="type-cover tone-accent " aria-hidden="true"><span class="tc-title">Se lo digo en concreto</span><span class="tc-meta"><span>Serie vertical de opinión</span><span>Instagram ↗</span></span></span><span class="clip-idx">09</span></span>
         <span class="clip-body">
           <span class="clip-title">Se lo digo en concreto</span>
           <span class="clip-role">Edición de video</span>
@@ -140,7 +150,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/hablando-como-los-locos" data-year="2025" data-tags="edicion color">
-        <span class="clip-media"><span class="type-cover tone-ink " aria-hidden="true"><span class="tc-title">Hablando como los Locos</span><span class="tc-meta"><span>Reels sobre podcast</span><span>Instagram ↗</span></span></span><span class="clip-idx">09</span></span>
+        <span class="clip-media"><span class="type-cover tone-ink " aria-hidden="true"><span class="tc-title">Hablando como los Locos</span><span class="tc-meta"><span>Reels sobre podcast</span><span>Instagram ↗</span></span></span><span class="clip-idx">10</span></span>
         <span class="clip-body">
           <span class="clip-title">Hablando como los Locos</span>
           <span class="clip-role">Edición de video</span>
@@ -148,7 +158,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/laboratorio-de-actuacion-el-vicio" data-year="2025" data-tags="edicion color">
-        <span class="clip-media"><img class="" src="/img/el-vicio.webp" alt="Laboratorio de actuación — El Vicio Producciones — Edición de video" loading="lazy" decoding="async"><span class="clip-idx">10</span></span>
+        <span class="clip-media"><img class="" src="/img/el-vicio.webp" alt="Laboratorio de actuación — El Vicio Producciones — Edición de video" loading="lazy" decoding="async"><span class="clip-idx">11</span></span>
         <span class="clip-body">
           <span class="clip-title">Laboratorio de actuación</span>
           <span class="clip-role">Postproducción</span>
@@ -156,7 +166,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/marleny-arauz" data-year="2025" data-tags="edicion">
-        <span class="clip-media"><span class="type-cover tone-clay " aria-hidden="true"><span class="tc-title">Marleny Araúz</span><span class="tc-meta"><span>Reels de marca personal</span><span>Instagram ↗</span></span></span><span class="clip-idx">11</span></span>
+        <span class="clip-media"><span class="type-cover tone-clay " aria-hidden="true"><span class="tc-title">Marleny Araúz</span><span class="tc-meta"><span>Reels de marca personal</span><span>Instagram ↗</span></span></span><span class="clip-idx">12</span></span>
         <span class="clip-body">
           <span class="clip-title">Marleny Araúz</span>
           <span class="clip-role">Edición de video</span>
@@ -164,7 +174,7 @@
         </span>
       </a><span class="tl-year" data-sep="2024" aria-hidden="true"><b>2024</b></span>
       <a class="clip" href="/proyecto/un-perdon-no-es-suficiente" data-year="2024" data-tags="cortos color">
-        <span class="clip-media"><img class="" src="/img/perdon.webp" alt="Un perdón no es suficiente — Cortometraje" loading="lazy" decoding="async"><span class="clip-idx">12</span></span>
+        <span class="clip-media"><img class="" src="/img/perdon.webp" alt="Un perdón no es suficiente — Cortometraje" loading="lazy" decoding="async"><span class="clip-idx">13</span></span>
         <span class="clip-body">
           <span class="clip-title">Un perdón no es suficiente</span>
           <span class="clip-role">Director de posproducción, DP y colorista</span>
@@ -172,7 +182,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/dopamine-jara" data-year="2024" data-tags="direccion color">
-        <span class="clip-media"><img class="" src="/img/dopamine.webp" alt="Dopamine — Jara — Videoclip" loading="lazy" decoding="async"><span class="clip-idx">13</span></span>
+        <span class="clip-media"><img class="" src="/img/dopamine.webp" alt="Dopamine — Jara — Videoclip" loading="lazy" decoding="async"><span class="clip-idx">14</span></span>
         <span class="clip-body">
           <span class="clip-title">Dopamine</span>
           <span class="clip-role">Asistente de dirección</span>
@@ -180,7 +190,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/la-vida-no-es-una" data-year="2024" data-tags="direccion color">
-        <span class="clip-media"><img class="" src="/img/la-vida.webp" alt="La vida no es una __ — Campaña de comerciales" loading="lazy" decoding="async"><span class="clip-idx">14</span></span>
+        <span class="clip-media"><img class="" src="/img/la-vida.webp" alt="La vida no es una __ — Campaña de comerciales" loading="lazy" decoding="async"><span class="clip-idx">15</span></span>
         <span class="clip-body">
           <span class="clip-title">La vida no es una __</span>
           <span class="clip-role">Dirección, montaje, VFX y color</span>
@@ -188,7 +198,7 @@
         </span>
       </a><span class="tl-year" data-sep="2023" aria-hidden="true"><b>2023</b></span>
       <a class="clip" href="/proyecto/the-book" data-year="2023" data-tags="cortos color">
-        <span class="clip-media"><img class="" src="/img/the-book.webp" alt="The Book — Cortometraje" loading="lazy" decoding="async"><span class="clip-idx">15</span></span>
+        <span class="clip-media"><img class="" src="/img/the-book.webp" alt="The Book — Cortometraje" loading="lazy" decoding="async"><span class="clip-idx">16</span></span>
         <span class="clip-body">
           <span class="clip-title">The Book</span>
           <span class="clip-role">Camarógrafo y colorista</span>
@@ -196,7 +206,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/staccato" data-year="2023" data-tags="direccion cortos color">
-        <span class="clip-media"><img class="" src="/img/staccato.webp" alt="Staccato — Cortometraje" loading="lazy" decoding="async"><span class="clip-idx">16</span></span>
+        <span class="clip-media"><img class="" src="/img/staccato.webp" alt="Staccato — Cortometraje" loading="lazy" decoding="async"><span class="clip-idx">17</span></span>
         <span class="clip-body">
           <span class="clip-title">Staccato</span>
           <span class="clip-role">Director</span>
@@ -204,7 +214,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/el-invasor" data-year="2023" data-tags="direccion cortos color">
-        <span class="clip-media"><img class="" src="/img/el-invasor.webp" alt="El Invasor — Corto animado" loading="lazy" decoding="async"><span class="clip-idx">17</span></span>
+        <span class="clip-media"><img class="" src="/img/el-invasor.webp" alt="El Invasor — Corto animado" loading="lazy" decoding="async"><span class="clip-idx">18</span></span>
         <span class="clip-body">
           <span class="clip-title">El Invasor</span>
           <span class="clip-role">Dirección, ilustración, animación y edición</span>
@@ -212,7 +222,7 @@
         </span>
       </a><span class="tl-year" data-sep="2022" aria-hidden="true"><b>2022</b></span>
       <a class="clip" href="/proyecto/elecciones-2022-unisabana-medios" data-year="2022" data-tags="cubrimiento">
-        <span class="clip-media"><span class="type-cover tone-ink " aria-hidden="true"><span class="tc-title">Elecciones 2022</span><span class="tc-meta"><span>Transmisión en vivo</span><span>YouTube ↗</span></span></span><img class="" src="https://i.ytimg.com/vi/DuO8B_LhX5w/hqdefault.jpg" alt="Cubrimiento de elecciones 2022 — Unisabana Medios — Transmisión en vivo" loading="lazy" decoding="async" onerror="this.remove()"><span class="clip-idx">18</span></span>
+        <span class="clip-media"><span class="type-cover tone-ink " aria-hidden="true"><span class="tc-title">Elecciones 2022</span><span class="tc-meta"><span>Transmisión en vivo</span><span>YouTube ↗</span></span></span><img class="" src="https://i.ytimg.com/vi/DuO8B_LhX5w/hqdefault.jpg" alt="Cubrimiento de elecciones 2022 — Unisabana Medios — Transmisión en vivo" loading="lazy" decoding="async" onerror="this.remove()"><span class="clip-idx">19</span></span>
         <span class="clip-body">
           <span class="clip-title">Elecciones 2022</span>
           <span class="clip-role">Curaduría de material en tiempo real</span>
@@ -220,7 +230,7 @@
         </span>
       </a>
       <a class="clip" href="/proyecto/ums-juanse-laverde" data-year="2022" data-tags="direccion color">
-        <span class="clip-media"><img class="" src="/img/ums.webp" alt="Juanse Laverde — Unisabana Music Sessions — Music session" loading="lazy" decoding="async"><span class="clip-idx">19</span></span>
+        <span class="clip-media"><img class="" src="/img/ums.webp" alt="Juanse Laverde — Unisabana Music Sessions — Music session" loading="lazy" decoding="async"><span class="clip-idx">20</span></span>
         <span class="clip-body">
           <span class="clip-title">UMS × Juanse Laverde</span>
           <span class="clip-role">Dirección, edición y color</span>
@@ -375,7 +385,7 @@
       <p>Hoy dirijo la parte creativa de <strong>Lemon Drop</strong>, donde cruzamos producción audiovisual, contenido para redes y edición con IA.</p>
       
       <dl class="stats">
-        <div><dt>Proyectos</dt><dd>19</dd></div>
+        <div><dt>Proyectos</dt><dd>20</dd></div>
         <div><dt>Años activos</dt><dd>2022—26</dd></div>
         <div><dt>Piezas para redes</dt><dd>15+</dd></div>
         <div><dt>Galardones</dt><dd>02</dd></div>
@@ -409,7 +419,7 @@
       <a class="footer-mail" href="/contacto">Hablemos <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
     </div>
     <nav class="footer-links" aria-label="Pie de página">
-      <div><p class="eyebrow">Sitio</p><a href="/">Inicio</a><a href="/trabajos">Trabajos</a><a href="/redes">Edición para redes</a><a href="/marca-personal">Marca personal</a><a href="/#fotografia">Fotografía</a></div>
+      <div><p class="eyebrow">Sitio</p><a href="/">Inicio</a><a href="/trabajos">Trabajos</a><a href="/ia-aplicada">IA aplicada</a><a href="/redes">Edición para redes</a><a href="/marca-personal">Marca personal</a><a href="/#fotografia">Fotografía</a></div>
       <div><p class="eyebrow">Redes</p><a href="https://www.instagram.com/smnmelgarejo/" target="_blank" rel="noreferrer noopener">Instagram</a><a href="https://www.linkedin.com/in/simon-melgarejo/" target="_blank" rel="noreferrer noopener">LinkedIn</a><a href="https://www.youtube.com/@simonmelgarejo" target="_blank" rel="noreferrer noopener">YouTube</a></div>
     </nav>
   </div>

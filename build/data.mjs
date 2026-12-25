@@ -205,30 +205,41 @@ export const PROJECTS = [
   // Borradores pendientes de material (video, portada, año y textos). Quitar `draft` para publicar
   // y moverlos a su lugar cronológico.
   {
-    slug: 'munequita', title: 'Muñequita', short: 'Muñequita',
+    slug: 'munequita', studio: 'Lemon Drop', title: 'Muñequita', short: 'Muñequita',
     year: null, format: 'Cortometraje · Proyecto 48', role: '',
     tags: ['cortos'], tone: 'ink', media: [], draft: true
   },
   {
-    slug: 'estrellas-y-cigarras', title: 'Estrellas y Cigarras',
+    slug: 'estrellas-y-cigarras', studio: 'HACA', title: 'Estrellas y Cigarras',
     year: null, format: 'Largometraje', role: 'VFX',
     tags: [], tone: 'ink', media: [], draft: true
   },
   {
-    slug: 'rastrojo', title: 'Rastrojo',
+    slug: 'rastrojo', studio: 'Independiente', title: 'Rastrojo',
     year: null, format: 'Cortometraje', role: 'Montaje y color',
     tags: ['cortos', 'color'], tone: 'ink', media: [], draft: true
   },
   {
-    slug: 'emi-365', title: 'emi 365 — Manifiesto con IA', short: 'emi 365',
+    slug: 'emi-365', studio: 'Humind', title: 'emi 365 — Manifiesto con IA', short: 'emi 365',
     year: null, format: 'Manifiesto con IA', role: '', client: 'Emi Falck',
     reto: 'Acompañar el cambio de posicionamiento de Emi Falck.',
     tags: ['ia'], tone: 'accent', media: [], draft: true
   },
   {
-    slug: 'ucm-uruguay', title: 'UCM — Workflow de fotografía con IA', short: 'UCM Uruguay',
+    slug: 'ucm-uruguay', studio: 'Humind', title: 'UCM — Workflow de fotografía con IA', short: 'UCM Uruguay',
     year: null, format: 'Workflow de fotografía con IA', role: 'Producción del workflow', client: 'UCM · Uruguay',
     tags: ['ia'], tone: 'sand', media: [], draft: true
+  },
+  {
+    slug: 'pilates-life-studio', studio: 'Lemon Drop', title: 'Pilates Life Studio — manejo de redes', short: 'Pilates Life Studio',
+    year: null, format: 'Manejo de redes', role: '', client: 'Pilates Life Studio',
+    tags: ['edicion'], tone: 'sand', media: [], draft: true
+  },
+  {
+    // Pendiente: qué es Tatacoa (formato, año, rol) y su material.
+    slug: 'tatacoa', studio: 'Lemon Drop', title: 'Tatacoa',
+    year: null, format: 'Por definir', role: '',
+    tags: [], tone: 'clay', media: [], draft: true
   },
   {
     // El caso completo vive en /ia-aplicada (AI_CASE, abajo).
@@ -468,7 +479,7 @@ export const COLLECTIONS = [
     }
   },
   // Pendiente: fotos en img/colecciones/kinder/ y relato (story). Sin fotos no aparece en el sitio.
-  { slug: 'kinder', title: 'Kinder', subtitle: 'Fotografía para un cortometraje' },
+  { slug: 'kinder', title: 'Kinder', subtitle: 'Fotografía para un cortometraje', production: 'Independiente' },
   {
     // Recopilatorio de diseño gráfico: galería simple (sin `story`), en orden de fecha.
     slug: 'flyers-la-base', title: 'Flyers de La Base', subtitle: 'Diseño gráfico impulsado con IA', kind: 'Diseño gráfico', unit: 'piezas',

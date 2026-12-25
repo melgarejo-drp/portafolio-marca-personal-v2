@@ -98,7 +98,7 @@ export const PROJECTS = [
     media: [{ drive: '1KuXJic0fXOw-w7AeqzAI1v2P5Khz6jxk', title: 'Un perdón no es suficiente' }]
   },
   {
-    slug: 'marleny-arauz', studio: 'Lemon Drop', title: 'Marleny Araúz — reels de marca personal', short: 'Marleny Araúz',
+    slug: 'marleny-arauz', studio: 'Humind', title: 'Marleny Araúz — reels de marca personal', short: 'Marleny Araúz',
     year: 2025, format: 'Reels de marca personal', role: 'Edición de video', client: 'Marleny Araúz',
     tags: ['edicion'], tone: 'clay',
     respuesta: 'Edición de reels de marca personal para Marleny Araúz.',
@@ -120,21 +120,21 @@ export const PROJECTS = [
     ]
   },
   {
-    slug: 'hablando-como-los-locos', studio: 'Lemon Drop', title: 'Hablando como los Locos',
+    slug: 'hablando-como-los-locos', studio: 'Humind', title: 'Hablando como los Locos',
     year: 2025, format: 'Reels sobre podcast', role: 'Edición de video', client: 'Hablando como los Locos',
     tags: ['edicion', 'color'], tone: 'ink',
     respuesta: 'Reels a partir de los episodios del podcast Hablando como los Locos.',
     media: [{ ig: 'DQH8rlmCitW', kind: 'reel', title: 'Hablando como los Locos' }]
   },
   {
-    slug: 'se-lo-digo-en-concreto', studio: 'Lemon Drop', title: 'Se lo digo en concreto',
+    slug: 'se-lo-digo-en-concreto', studio: 'Humind', title: 'Se lo digo en concreto',
     year: 2025, format: 'Serie vertical de opinión', role: 'Edición de video',
     tags: ['edicion'], tone: 'accent',
     respuesta: 'Edición de la serie vertical de opinión Se lo digo en concreto.',
     media: [{ ig: 'DQ9p4ShjlRh', kind: 'reel', title: 'Se lo digo en concreto' }]
   },
   {
-    slug: 'sin-prisa-y-sin-pausa', studio: 'Lemon Drop', title: 'Sin prisa y sin pausa',
+    slug: 'sin-prisa-y-sin-pausa', studio: 'Humind', title: 'Sin prisa y sin pausa',
     year: 2026, format: 'Promocionales para serie', role: 'Edición de video',
     tags: ['edicion'], tone: 'sand',
     respuesta: 'Promocionales para la serie Sin prisa y sin pausa.',
@@ -232,8 +232,8 @@ export const PROJECTS = [
   },
   {
     // El caso completo vive en /ia-aplicada (AI_CASE, abajo).
-    slug: 'humind', title: 'Humind AI-First', short: 'Humind AI-First',
-    year: 2026, format: 'Implementación de IA', role: 'AI Specialist', client: 'Humind',
+    slug: 'humind', studio: 'Humind', title: 'Humind AI-First', short: 'Humind AI-First',
+    year: 2026, format: 'Implementación de IA', role: 'AI Specialist',
     tags: ['ia'], tone: 'ink', caseUrl: '/ia-aplicada',
     reto: 'Buena parte del tiempo del equipo se iba en tareas mecánicas: informes, búsqueda de stock, adaptación de plantillas y presentaciones. Había que producir más rápido sin perder calidad ni reemplazar a nadie.',
     respuesta: 'Un sistema de IA para toda la agencia: agentes, sistemas de diseño, plugins y conexiones por MCP que cubren desde el análisis de datos hasta la exportación de piezas.',

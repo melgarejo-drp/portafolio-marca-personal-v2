@@ -141,7 +141,7 @@ export const PROJECTS = [
     media: [{ ig: 'DVlfcHNDjXG', kind: 'reel', title: 'Sin prisa y sin pausa' }]
   },
   {
-    slug: 'podcast-familia-y-empresas', studio: 'Lemon Drop', title: 'Podcast Familia y Empresas',
+    slug: 'podcast-familia-y-empresas', studio: 'Humind', title: 'Podcast Familia y Empresas',
     year: 2026, format: 'Contenidos sobre podcast', role: 'Edición de video',
     tags: ['edicion'], cover: '/img/familia-y-empresas.webp', coverVertical: true,
     respuesta: 'Contenidos de video a partir de los episodios del podcast Familia y Empresas.',
@@ -152,7 +152,7 @@ export const PROJECTS = [
     ]
   },
   {
-    slug: 'monica-gomez-jaramillo', studio: 'Lemon Drop', title: 'Mónica Gómez Jaramillo — marca personal y edición automatizada', short: 'Mónica Gómez Jaramillo',
+    slug: 'monica-gomez-jaramillo', studio: 'Humind', title: 'Mónica Gómez Jaramillo — marca personal y edición automatizada', short: 'Mónica Gómez Jaramillo',
     year: 2026, format: 'Edición automatizada con IA', role: 'Edición de video y automatización', client: 'Mónica Gómez Jaramillo',
     tags: ['edicion', 'ia'], cover: '/img/monica-gomez.webp',
     reto: 'Editar en un día toda una parrilla de contenidos sin morir en el intento.',
@@ -185,7 +185,7 @@ export const PROJECTS = [
     media: [{ video: '/media/hedra.mp4', poster: '/img/hedra.webp', title: 'Hedra' }]
   },
   {
-    slug: 'cine-colombia-emi-falck', studio: 'Lemon Drop', title: 'Comercial Cine Colombia — Emi Falck', short: 'Cine Colombia × Emi Falck',
+    slug: 'cine-colombia-emi-falck', studio: 'Humind', title: 'Comercial Cine Colombia — Emi Falck', short: 'Cine Colombia × Emi Falck',
     year: 2026, format: 'Comercial con IA', role: '', client: 'Cine Colombia · Emi Falck',
     tags: ['ia', 'direccion', 'color'], cover: '/img/cine-colombia.webp',
     reto: 'Cambiar la publicidad de salas de Cine Colombia por una que se sintiera como ver una película.',
